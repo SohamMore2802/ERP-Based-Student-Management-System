@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ERP Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ERP Student Management System</h1>
+  </header>
+
+  <main>
+    <!-- LOGIN SECTION -->
+    <section id="login-section">
+      <h2>Login</h2>
+      <input id="login-id" type="number" placeholder="Enter ID">
+      <input id="login-pass" type="password" placeholder="Enter Password">
+      <button onclick="login()">Login</button>
+      <p id="login-msg"></p>
+    </section>
+
+    <!-- DASHBOARD SECTION -->
+    <section id="dashboard" class="hidden">
+      <h2 id="welcome"></h2>
+      <button id="logout" onclick="logout()">Logout</button>
+
+      <!-- STUDENT PANEL -->
+      <div id="student-panel" class="hidden">
+        <h3>Your Subjects</h3>
+        <table id="subject-table"></table>
+
+        <h4>Enroll New Subject</h4>
+        <input id="new-subject" placeholder="Subject name">
+        <button onclick="enroll()">Enroll</button>
+
+        <h4>Change Password</h4>
+        <input id="new-pass" type="password" placeholder="New Password">
+        <button onclick="changePassword()">Change</button>
+
+        <h4>Generate Report</h4>
+        <button onclick="generateReport()">View Report Card</button>
+        <pre id="report"></pre>
+      </div>
+
+      <!-- TUTOR PANEL -->
+      <div id="tutor-panel" class="hidden">
+        <h3>Reset Student Password</h3>
+        <input id="reset-id" type="number" placeholder="Student ID">
+        <input id="reset-pass" placeholder="New Password">
+        <button onclick="resetPassword()">Reset Password</button>
+      </div>
+
+      <!-- TEACHER PANEL -->
+      <div id="teacher-panel" class="hidden">
+        <h3>Teacher Panel</h3>
+        <button onclick="viewUsers()">View All Users</button>
+        <div id="user-list"></div>
+
+        <h4>Update Grade</h4>
+        <input id="grade-id" type="number" placeholder="Student ID">
+        <input id="grade-index" type="number" placeholder="Subject index (1-based)">
+        <input id="grade-val" type="number" placeholder="New grade (0-100)">
+        <button onclick="updateGrade()">Update Grade</button>
+
+        <h4>Add Student</h4>
+        <input id="add-id" type="number" placeholder="ID">
+        <input id="add-name" placeholder="Name">
+        <input id="add-pass" placeholder="Password">
+        <button onclick="addStudent()">Add Student</button>
+
+        <h4>Remove User</h4>
+        <input id="remove-id" type="number" placeholder="User ID">
+        <button onclick="removeUser()">Remove</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

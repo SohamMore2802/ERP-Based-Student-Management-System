@@ -1,0 +1,12 @@
+# Compiled Executables & Objects
+*.exe
+*.o
+*.obj
+*.out
+
+# Temporary files
+tempCodeRunnerFile.*
+
+# IDE & Editor files
+.vscode/
+.idea/

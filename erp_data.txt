@@ -1,0 +1,10 @@
+SUBJ|401|CS401 - Database Systems
+SUBJ|305|SE305 - Software Engineering
+SUBJ|201|MATH201 - Linear Algebra
+SUBJ|100|LIT100 - Technical Writing
+SUBJ|205|MATH205 - Calculus
+SUBJ|110|PHYS110 - Mechanics
+USER|student|101|Soham More|pass123|Student|1|0|0|205,110|85,0|Completed,Enrolled
+USER|student|102|Samarth Patil|testpass|Student|1|0|0|401|40|Failed
+USER|mentor|201|Mentor Virajas|mentorpass|Mentor|1|0|0|||
+USER|teacher|301|Professor Abhinav|teachpass|Teacher|1|0|0|||
